@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ທັກທາຍຄົນໜ້າຮັກ 😊</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Phetsarath&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Phetsarath', sans-serif;
+        }
+
+        body {
+            background: min-height: 100vh;
+            background: linear-gradient(135deg, #ffe5ec 0%, #ffb3c6 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(255, 75, 110, 0.2);
+            text-align: center;
+            max-width: 400px;
+            width: 100%;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #ff4b6e;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #ff4b6e;
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .tag {
+            background: #ffe5ec;
+            color: #ff4b6e;
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 14px;
+            display: inline-block;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        p {
+            color: #555;
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            background: #ff4b6e;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 50px;
+            font-size: 16px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.3s, transform 0.2s;
+            box-shadow: 0 5px 15px rgba(255, 75, 110, 0.4);
+        }
+
+        .btn:hover {
+            background: #ff0f43;
+            transform: scale(1.05);
+        }
+
+        .btn:active {
+            transform: scale(0.95);
+        }
+
+        #hidden-message {
+            display: none;
+            margin-top: 20px;
+            padding: 15px;
+            background: #fff0f3;
+            border-radius: 10px;
+            border-left: 5px solid #ff4b6e;
+            color: #ff4b6e;
+            font-weight: bold;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <img src="Screenshot (13).png" alt="My Profile" class="profile-img">
+        
+        <h1>ສະບາຍດີເຮົາຊື່ ເດັ່ນພົງ CEO 😊</h1>
+        <div class="tag">CEO DENPHONG</div>
+        
+        <p>
+            ເປັນຊີອີໂອທີ່ຮຽນເລື່ອງການເງິນລະດັບໂລກ... 
+            ແຕ່ຖ້າເປັນເລື່ອງຫົວໃຈ ແມ່ນຢາກໃຫ້ເຈົ້າມາຊ່ວຍເບິ່ງແຍງໃຫ້ແນ່ໄດ້ບໍ່? 🤍
+        </p>
+
+        <button class="btn" onclick="revealLove()">ກົດປຸ່ມບອກຄວາມໃນໃຈ 💖</button>
+
+        <div id="hidden-message">
+            ຍິນດີທີ່ໄດ້ຮູ້ຈັກເດີ້! ຖ້າບໍ່ລັງກຽດ ຂໍ ID Line ຫຼື ເຟສບຸກ ໄວ້ລົມກັນໄດ້ບໍ່ຄຮັບ? 🥰✨
+        </div>
+    </div>
+
+    <script>
+        function revealLove() {
+            var message = document.getElementById("hidden-message");
+            if (message.style.display === "block") {
+                message.style.display = "none";
+            } else {
+                message.style.display = "block";
+            }
+        }
+    </script>
+</body>
+</html>
